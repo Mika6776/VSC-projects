@@ -1,0 +1,10 @@
+[project]
+name = "option-calculator-tkinter"
+version = "0.1.0"
+description = "Tkinter calculator for two financial engineering labs: stock options and ZCB pricing."
+readme = "README.md"
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
