@@ -24,29 +24,7 @@ Desktop-приложение на `tkinter` для двух лабораторн
 - вычислять цену фьючерса на бескупонную облигацию;
 - считать цену американского call-опциона на фьючерс для двух страйков.
 
-## Структура проекта
 
-```text
-.
-├── .gitignore
-├── main.py
-├── pyproject.toml
-├── README.md
-├── LABORATORNAYA_RABOTA_1.doc
-├── LABORATORNAYa_RABOTA_2.doc
-├── TSP1.xlsx
-├── TSP2.xlsx
-└── option_calculator
-    ├── __init__.py
-    ├── calculator.py
-    ├── formatting.py
-    ├── lab1_calculator.py
-    ├── lab1_models.py
-    ├── lab1_ui.py
-    ├── lab2_ui.py
-    ├── models.py
-    └── ui.py
-```
 
 ## Запуск
 
@@ -100,9 +78,4 @@ python main.py
 - `strike_1 = 70%`
 - `strike_2 = 80%`
 
-При расчете по шаблону `TSP2.xlsx` получаются:
 
-- `F0 = 75.7862%`
-- `f0 = 63.4452%`
-- `C0(70%) = 0.07395%`
-- `C0(80%) = 0`
